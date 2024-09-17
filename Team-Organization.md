@@ -8,7 +8,7 @@ Discord/Zoom
 
 ## Other
 Platform: PC (Possibly iOS for next semester).\
-IDE: VSCode (maybe?)\
+IDE: VSCode \
 Backend: Not needed\
 Libraries/Frameworks: TensorFlow, OpenCV, and YOLO\
 APIs: OpenAI API and Google Cloud API\
