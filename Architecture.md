@@ -1,4 +1,9 @@
-# Architecture 🏗️
+# Diagram
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/83abbb07-fb89-43b8-bda6-efb5ae7c9e23" alt="Architecture Diagram"/>
+</p>
+
+# Description
 * ### Users
   * Users will be prompted to login with their information and data stored in a firebase server.
   * At the moment, there is no data associated with individual users, but there is room for growth:
@@ -15,8 +20,3 @@
 * ### Feedback
   * Natural speech as text will be generated using OpenAI's API and converted to audible speech using the Google Cloud API.
     * This process will be done as the holds are recognized, on a shorter idle timer than actually giving the feedback, to ensure that feedback is seamlessly communicated.
-
-## Diagram 📊
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/83abbb07-fb89-43b8-bda6-efb5ae7c9e23" alt="Architecture Diagram"/>
-</p>
