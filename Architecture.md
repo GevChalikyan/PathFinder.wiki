@@ -11,7 +11,7 @@
 * ### Machine Learning Model
   * Machine learning models will be using TensorFlow Lite models to run efficiently on mobile hardware.
     * Using [publicly available data](https://universe.roboflow.com/rock-climbing-9qwqx/annotated-hold-detection), we will be training a model of YOLO for quick and efficient object detection to locate holds.
-    * An existing TensorFlow models used for body position tracking in order to follow the user's movements as they traverse the route.\
+    * An existing TensorFlow models used for body position tracking in order to follow the user's movements as they traverse the route.
 * ### Setup
   * As a mobile app, PathFinder will use the climber's phone aimed at their bouldering climb to observe and analyze the scene.
 * ### Process
